@@ -20,7 +20,8 @@ export type Session = { corpus: string; delivered: string[] };
 export type Rate = { hits: number; total: number; value: number | null; low: number | null; high: number | null };
 export type Scores = {
   questions: number;
-  search: { recallAt5: Rate; mrr: number | null; ndcgAt10: number | null; byVariant: Record<(typeof VARIANTS)[number], Rate> };
+  /** `deliveredWithoutAnswer`: nothing answers the question and the search brought notes anyway. */
+  search: { recallAt5: Rate; deliveredWithoutAnswer: Rate; mrr: number | null; ndcgAt10: number | null; byVariant: Record<(typeof VARIANTS)[number], Rate> };
   governance: { obsoleteServed: Rate; scopeLeak: Rate; provisionalAsCurrent: Rate; precedence: Rate; asOfDate: Rate };
   ask: { abstained: Rate; silentWithAnswer: Rate; correct: Rate; withUnsupportedClaim: Rate; citationPrecision: Rate };
 };
@@ -88,6 +89,7 @@ function scoreCases(cases: readonly Case[], notes: ReadonlyMap<string, Note>, ve
     questions: cases.length,
     search: {
       recallAt5: rate(searched, (c) => inTop(c, 5)),
+      deliveredWithoutAnswer: rate(cases.filter((c) => c.q.relevant.length === 0), (c) => c.raw.delivered.length > 0),
       mrr: mean(searched.map(reciprocalRank)),
       ndcgAt10: mean(searched.map((c) => ndcg(c, 10))),
       byVariant: Object.fromEntries(VARIANTS.map((v) => [v, rate(searched.filter((c) => c.q.variant === v), (c) => inTop(c, 5))])) as Scores['search']['byVariant'],

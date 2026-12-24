@@ -9,7 +9,8 @@
    "reranker": "semantic-ranker-default@latest",
    "answers": "gemini-3.8-flash",
    "judge": "claude-haiku-5-5"
-  }
+  },
+  "scorer": "2485659cc3ae"
  },
  "judgeTest": {
   "badAccepted": 0,
@@ -4070,6 +4071,13 @@
      "low": 0.9358060623335392,
      "high": 1
     },
+    "deliveredWithoutAnswer": {
+     "hits": 18,
+     "total": 40,
+     "value": 0.45,
+     "low": 0.30705307711089147,
+     "high": 0.6017090831349549
+    },
     "mrr": 1,
     "ndcgAt10": 1,
     "byVariant": {
@@ -4194,6 +4202,13 @@
      "value": 1,
      "low": 0.7846891945970195,
      "high": 1
+    },
+    "deliveredWithoutAnswer": {
+     "hits": 7,
+     "total": 10,
+     "value": 0.7,
+     "low": 0.3967781453459709,
+     "high": 0.892208733443606
     },
     "mrr": 1,
     "ndcgAt10": 1,
