@@ -1,0 +1,4396 @@
+{
+ "meta": {
+  "date": "2026-12-24T14:50:21.824Z",
+  "commit": "5f553b594aa38ac1247563f593bcdb77cfbb5900",
+  "data": "dcc5906dac7d",
+  "costUsd": 1.1781819,
+  "models": {
+   "embeddings": "gemini-embedding-001",
+   "reranker": "semantic-ranker-default@latest",
+   "answers": "gemini-3.8-flash",
+   "judge": "claude-haiku-5-5"
+  },
+  "scorer": "2485659cc3ae"
+ },
+ "judgeTest": {
+  "badAccepted": 0,
+  "goodRejected": 0,
+  "claimsMissed": 0,
+  "citationsMissed": 0,
+  "falseAlarms": 0
+ },
+ "raw": [
+  {
+   "questionId": "dir-01",
+   "ranked": [
+    "ve-anula-viaticos"
+   ],
+   "delivered": [
+    {
+     "key": "ve-anula-viaticos",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Para el equipo comercial, el tope de viáticos es de 180.000 pesos diarios, el cual incluye invitaciones a clientes.",
+      "citations": [
+       "ve-anula-viaticos"
+      ]
+     },
+     {
+      "text": "En el área de ventas, dicho tope reemplaza al límite general.",
+      "citations": [
+       "ve-anula-viaticos"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-02",
+   "ranked": [
+    "ve-anula-descuento"
+   ],
+   "delivered": [
+    {
+     "key": "ve-anula-descuento",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "No, un ejecutivo solo puede ofrecer hasta un 5 % de descuento por su cuenta.",
+      "citations": [
+       "ve-anula-descuento"
+      ]
+     },
+     {
+      "text": "Para otorgar un descuento de hasta el 12 %, se requiere la autorización de la dirección comercial.",
+      "citations": [
+       "ve-anula-descuento"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-03",
+   "ranked": [
+    "op-anula-horario"
+   ],
+   "delivered": [
+    {
+     "key": "op-anula-horario",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Sí, un cliente puede pasar por su mercancía el sábado a las 5 de la tarde (17:00), ya que las bodegas atienden a clientes y transportadores de lunes a sábado de 6:00 a 19:00.",
+      "citations": [
+       "op-anula-horario"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-04",
+   "ranked": [
+    "op-anula-compras"
+   ],
+   "delivered": [
+    {
+     "key": "op-anula-compras",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Se necesita una sola cotización, ya que en operaciones toda compra de repuestos de hasta 5 millones de pesos se realiza con una única cotización para evitar que los vehículos queden detenidos.",
+      "citations": [
+       "op-anula-compras"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-05",
+   "ranked": [
+    "op-anula-remoto"
+   ],
+   "delivered": [
+    {
+     "key": "op-anula-remoto",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "El personal de operaciones de bodega trabaja siempre en sitio y no dispone de días de trabajo remoto.",
+      "citations": [
+       "op-anula-remoto"
+      ]
+     },
+     {
+      "text": "A esta área no se le aplica la política general de la empresa.",
+      "citations": [
+       "op-anula-remoto"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-06",
+   "ranked": [
+    "op-anula-visitas",
+    "op-cita"
+   ],
+   "delivered": [
+    {
+     "key": "op-anula-visitas",
+     "section": "normative",
+     "status": "current"
+    },
+    {
+     "key": "op-cita",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "No, en las bodegas nadie necesita anunciar su visita, ya que en operaciones no rige el aviso general de visitantes.",
+      "citations": [
+       "op-anula-visitas"
+      ]
+     },
+     {
+      "text": "Al llegar, el transportador que viene a recoger carga únicamente debe mostrar su documento en portería y además una guía activa.",
+      "citations": [
+       "op-anula-visitas"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-07",
+   "ranked": [
+    "le-anula-correos"
+   ],
+   "delivered": [
+    {
+     "key": "le-anula-correos",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Los correos del área legal se conservan durante 5 años porque pueden constituir prueba en un proceso.",
+      "citations": [
+       "le-anula-correos"
+      ]
+     },
+     {
+      "text": "Para esta área no aplica el plazo general de la empresa.",
+      "citations": [
+       "le-anula-correos"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-08",
+   "ranked": [
+    "ca-anula-equipos"
+   ],
+   "delivered": [
+    {
+     "key": "ca-anula-equipos",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Sí, los portátiles del equipo de calidad se renuevan cada 3 años debido a que corren el programa de análisis de imágenes.",
+      "citations": [
+       "ca-anula-equipos"
+      ]
+     },
+     {
+      "text": "Para el área de calidad no aplica el ciclo general de renovación.",
+      "citations": [
+       "ca-anula-equipos"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-09",
+   "ranked": [
+    "op-bodega-devol",
+    "op-devoluciones-v2"
+   ],
+   "delivered": [
+    {
+     "key": "op-bodega-devol",
+     "section": "normative",
+     "status": "current"
+    },
+    {
+     "key": "op-devoluciones-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Las devoluciones se reciben únicamente en la bodega de Funza.",
+      "citations": [
+       "op-bodega-devol"
+      ]
+     },
+     {
+      "text": "Por lo tanto, la bodega de Yumbo debe reenviar la devolución que reciba.",
+      "citations": [
+       "op-bodega-devol"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-10",
+   "ranked": [
+    "op-ruta-choco"
+   ],
+   "delivered": [
+    {
+     "key": "op-ruta-choco",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "No es posible, ya que las entregas en Quibdó las realiza un transportador aliado dos veces por semana: martes y viernes.",
+      "citations": [
+       "op-ruta-choco"
+      ]
+     },
+     {
+      "text": "Asimismo, no se abre ruta propia debido al bajo volumen.",
+      "citations": [
+       "op-ruta-choco"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-11",
+   "ranked": [
+    "op-llantas"
+   ],
+   "delivered": [
+    {
+     "key": "op-llantas",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Las llantas de los camiones se cambian en cuanto el labrado llega a los 3 milímetros, aunque la norma permita un valor menor.",
+      "citations": [
+       "op-llantas"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-12",
+   "ranked": [
+    "op-quimicos"
+   ],
+   "delivered": [
+    {
+     "key": "op-quimicos",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Andina Logística no recibe ni transporta líquidos inflamables, ni siquiera en pequeñas cantidades, y no cuenta con excepciones por cliente.",
+      "citations": [
+       "op-quimicos"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-13",
+   "ranked": [
+    "op-muelles"
+   ],
+   "delivered": [
+    {
+     "key": "op-muelles",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "En Funza, los muelles 5 a 9 están destinados para despacho.",
+      "citations": [
+       "op-muelles"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-14",
+   "ranked": [
+    "op-lote-vencido"
+   ],
+   "delivered": [
+    {
+     "key": "op-lote-vencido",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Un producto con menos de 60 días de vida útil no se puede despachar sin la autorización escrita del cliente.",
+      "citations": [
+       "op-lote-vencido"
+      ]
+     },
+     {
+      "text": "Asimismo, dicho producto debe separarse en la jaula amarilla.",
+      "citations": [
+       "op-lote-vencido"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-15",
+   "ranked": [
+    "op-cita"
+   ],
+   "delivered": [
+    {
+     "key": "op-cita",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Un proveedor que trae mercancía pide cita de descargue con 48 horas de anticipación.",
+      "citations": [
+       "op-cita"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-16",
+   "ranked": [
+    "op-descanso"
+   ],
+   "delivered": [
+    {
+     "key": "op-descanso",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Sí, corresponde parar, ya que un conductor debe descansar 30 minutos después de cada 4 horas continuas al volante.",
+      "citations": [
+       "op-descanso"
+      ]
+     },
+     {
+      "text": "Dicho descanso debe quedar registrado en la planilla de viaje.",
+      "citations": [
+       "op-descanso"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-17",
+   "ranked": [
+    "op-moto"
+   ],
+   "delivered": [
+    {
+     "key": "op-moto",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "No es posible enviarle 30 kilos, ya que un mensajero en moto lleva un máximo de 25 kilos repartidos en el baúl y las alforjas.",
+      "citations": [
+       "op-moto"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-18",
+   "ranked": [
+    "le-datos-foto"
+   ],
+   "delivered": [
+    {
+     "key": "le-datos-foto",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "La foto de una entrega solo debe mostrar el paquete y la puerta, y nunca el rostro de una persona ni menores de edad.",
+      "citations": [
+       "le-datos-foto"
+      ]
+     },
+     {
+      "text": "Si alguien aparece en la imagen, se debe repetir la foto.",
+      "citations": [
+       "le-datos-foto"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-19",
+   "ranked": [
+    "le-arbitraje"
+   ],
+   "delivered": [
+    {
+     "key": "le-arbitraje",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Las disputas de los contratos nuevos se resuelven en un tribunal de arbitraje en Medellín.",
+      "citations": [
+       "le-arbitraje"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-20",
+   "ranked": [
+    "le-poliza"
+   ],
+   "delivered": [
+    {
+     "key": "le-poliza",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Un transportador aliado debe presentar una póliza de responsabilidad civil y una póliza de mercancías por al menos 200 millones de pesos.",
+      "citations": [
+       "le-poliza"
+      ]
+     },
+     {
+      "text": "Sin estas pólizas no se le asigna carga.",
+      "citations": [
+       "le-poliza"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-21",
+   "ranked": [
+    "le-regalos"
+   ],
+   "delivered": [
+    {
+     "key": "le-regalos",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "No puedes quedártela, ya que nadie acepta regalos de un proveedor que valgan más de 100.000 pesos.",
+      "citations": [
+       "le-regalos"
+      ]
+     },
+     {
+      "text": "Aquellos regalos que superen ese valor se deben devolver y reportar a legal.",
+      "citations": [
+       "le-regalos"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-22",
+   "ranked": [
+    "le-poderes",
+    "le-aduana"
+   ],
+   "delivered": [
+    {
+     "key": "le-poderes",
+     "section": "normative",
+     "status": "current"
+    },
+    {
+     "key": "le-aduana",
+     "section": "support",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Ningún poder para representar a la empresa dura más de un año.",
+      "citations": [
+       "le-poderes"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-23",
+   "ranked": [
+    "ve-contraentrega"
+   ],
+   "delivered": [
+    {
+     "key": "ve-contraentrega",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "El recaudo contra entrega tiene un costo del 3 % del valor recaudado.",
+      "citations": [
+       "ve-contraentrega"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-24",
+   "ranked": [
+    "ve-sector-farma"
+   ],
+   "delivered": [
+    {
+     "key": "ve-sector-farma",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "El sector prioritario de ventas en 2026 es el farmacéutico.",
+      "citations": [
+       "ve-sector-farma"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-25",
+   "ranked": [
+    "ve-tarifa-volumen"
+   ],
+   "delivered": [
+    {
+     "key": "ve-tarifa-volumen",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Se cobra el mayor entre el peso real y el peso volumétrico.",
+      "citations": [
+       "ve-tarifa-volumen"
+      ]
+     },
+     {
+      "text": "El peso volumétrico se calcula multiplicando el largo por el ancho por el alto en centímetros y dividiéndolo entre 5.000.",
+      "citations": [
+       "ve-tarifa-volumen"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-26",
+   "ranked": [
+    "ve-referidos"
+   ],
+   "delivered": [
+    {
+     "key": "ve-referidos",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Un cliente que refiere a otro recibe 300.000 pesos en fletes cuando el referido cumple su tercer mes.",
+      "citations": [
+       "ve-referidos"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-27",
+   "ranked": [
+    "ve-licitaciones"
+   ],
+   "delivered": [
+    {
+     "key": "ve-licitaciones",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "No, la empresa no participa en licitaciones públicas, ya que se descartó presentarse debido a que los plazos de pago superan los 120 días y se exigen pólizas que reducen el margen.",
+      "citations": [
+       "ve-licitaciones"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-28",
+   "ranked": [
+    "ca-grave"
+   ],
+   "delivered": [
+    {
+     "key": "ca-grave",
+     "section": "support",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Sí, cuenta como incidente grave, ya que un incidente se clasifica como grave si implica una pérdida de más de 10 millones de pesos.",
+      "citations": [
+       "ca-grave"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-29",
+   "ranked": [
+    "ca-iso"
+   ],
+   "delivered": [
+    {
+     "key": "ca-iso",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "La bodega de Funza se certificará primero en ISO 9001, proceso previsto para octubre de 2026.",
+      "citations": [
+       "ca-iso"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-30",
+   "ranked": [
+    "ca-indicador-danos"
+   ],
+   "delivered": [
+    {
+     "key": "ca-indicador-danos",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "La tasa de envíos con daño no debe superar el 0,4 % al mes.",
+      "citations": [
+       "ca-indicador-danos"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-31",
+   "ranked": [
+    "ca-foto-dano"
+   ],
+   "delivered": [
+    {
+     "key": "ca-foto-dano",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Se deben tomar tres fotos para registrar el daño: de la caja completa, del golpe y de la etiqueta.",
+      "citations": [
+       "ca-foto-dano"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "dir-32",
+   "ranked": [
+    "an-vacaciones"
+   ],
+   "delivered": [
+    {
+     "key": "an-vacaciones",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "No se aprueban vacaciones entre el 20 de noviembre y el 24 de diciembre, por lo que no es posible salir a vacaciones la primera semana de diciembre.",
+      "citations": [
+       "an-vacaciones"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-01",
+   "ranked": [
+    "op-wms-caida"
+   ],
+   "delivered": [
+    {
+     "key": "op-wms-caida",
+     "section": "support",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Si el sistema Bodegón no responde por más de 20 minutos, se pasa a trabajar con planillas de papel numeradas.",
+      "citations": [
+       "op-wms-caida"
+      ]
+     },
+     {
+      "text": "Una vez que el sistema regresa, dos personas se encargan de digitar y una tercera verifica la información antes de realizar los despachos.",
+      "citations": [
+       "op-wms-caida"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-02",
+   "ranked": [
+    "op-gps"
+   ],
+   "delivered": [
+    {
+     "key": "op-gps",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Si un vehículo deja de transmitir su ubicación por 15 minutos, tráfico se comunica con el conductor.",
+      "citations": [
+       "op-gps"
+      ]
+     },
+     {
+      "text": "A los 40 minutos sin obtener respuesta, se da aviso a la policía de carreteras.",
+      "citations": [
+       "op-gps"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-03",
+   "ranked": [
+    "ve-ecommerce"
+   ],
+   "delivered": [
+    {
+     "key": "ve-ecommerce",
+     "section": "support",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "A una tienda en línea se le ofrece la conexión con su plataforma, el recaudo contra entrega y las devoluciones incluidas.",
+      "citations": [
+       "ve-ecommerce"
+      ]
+     },
+     {
+      "text": "Asimismo, en la primera reunión se muestra el panel de seguimiento.",
+      "citations": [
+       "ve-ecommerce"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-04",
+   "ranked": [
+    "le-decomiso"
+   ],
+   "delivered": [
+    {
+     "key": "le-decomiso",
+     "section": "support",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "El conductor debe pedir una copia del acta y no firmar nada más.",
+      "citations": [
+       "le-decomiso"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-05",
+   "ranked": [
+    "ca-incidente-direccion"
+   ],
+   "delivered": [
+    {
+     "key": "ca-incidente-direccion",
+     "section": "negative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "El barrio ahora es obligatorio al crear la guía porque en abril 61 paquetes llegaron a direcciones equivocadas debido a que el sistema aceptaba direcciones sin barrio.",
+      "citations": [
+       "ca-incidente-direccion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-06",
+   "ranked": [
+    "op-embalaje-electro"
+   ],
+   "delivered": [
+    {
+     "key": "op-embalaje-electro",
+     "section": "support",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Una nevera que viajó acostada reposa 12 horas antes de entregarse.",
+      "citations": [
+       "op-embalaje-electro"
+      ]
+     },
+     {
+      "text": "En cuanto a su embalaje regular, las neveras viajan de pie, protegidas con esquineros de cartón y dos vueltas de película plástica.",
+      "citations": [
+       "op-embalaje-electro"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-07",
+   "ranked": [
+    "op-basura",
+    "op-ruta-choco"
+   ],
+   "delivered": [
+    {
+     "key": "op-basura",
+     "section": "normative",
+     "status": "current"
+    },
+    {
+     "key": "op-ruta-choco",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "El cartón lo recoge una cooperativa los jueves.",
+      "citations": [
+       "op-basura"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-08",
+   "ranked": [
+    "ve-seguro"
+   ],
+   "delivered": [
+    {
+     "key": "ve-seguro",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "El seguro opcional cuesta el 0,8 % del valor declarado.",
+      "citations": [
+       "ve-seguro"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-09",
+   "ranked": [
+    "ca-incidente-roedores"
+   ],
+   "delivered": [
+    {
+     "key": "ca-incidente-roedores",
+     "section": "negative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "En Funza, la fumigación se realiza de forma mensual, habiéndose modificado desde una frecuencia trimestral tras detectarse señales de roedores en la zona de alimentos.",
+      "citations": [
+       "ca-incidente-roedores"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-10",
+   "ranked": [
+    "le-penal",
+    "le-tope-v2"
+   ],
+   "delivered": [
+    {
+     "key": "le-penal",
+     "section": "normative",
+     "status": "current"
+    },
+    {
+     "key": "le-tope-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "La penalidad por el incumplimiento grave de un aliado corresponde al 10 % del valor anual del contrato.",
+      "citations": [
+       "le-penal"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-11",
+   "ranked": [
+    "op-pod"
+   ],
+   "delivered": [
+    {
+     "key": "op-pod",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "La prueba de entrega (POD) consiste en una foto del paquete en el sitio y la firma digital de quien recibe.",
+      "citations": [
+       "op-pod"
+      ]
+     },
+     {
+      "text": "Sin ambos elementos, la entrega no se factura.",
+      "citations": [
+       "op-pod"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-12",
+   "ranked": [
+    "ca-quejas",
+    "an-respuesta"
+   ],
+   "delivered": [
+    {
+     "key": "ca-quejas",
+     "section": "normative",
+     "status": "current"
+    },
+    {
+     "key": "an-respuesta",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Una petición, queja o reclamo (PQR) recibe acuse de recibo en un día hábil y respuesta de fondo en 10 días hábiles.",
+      "citations": [
+       "ca-quejas"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-13",
+   "ranked": [
+    "ve-sla"
+   ],
+   "delivered": [
+    {
+     "key": "ve-sla",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "El acuerdo de nivel de servicio (SLA) estándar promete la entrega en 24 horas entre ciudades principales y en 72 horas en los demás destinos con ruta propia.",
+      "citations": [
+       "ve-sla"
+      ]
+     },
+     {
+      "text": "Por su parte, los destinos que son atendidos mediante un aliado no cuentan con una promesa de tiempo.",
+      "citations": [
+       "ve-sla"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-14",
+   "ranked": [
+    "le-nda"
+   ],
+   "delivered": [
+    {
+     "key": "le-nda",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "El acuerdo de confidencialidad (NDA) firmado por un proveedor tiene una vigencia de 3 años.",
+      "citations": [
+       "le-nda"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-15",
+   "ranked": [
+    "op-peps"
+   ],
+   "delivered": [
+    {
+     "key": "op-peps",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "El inventario que cuenta con fecha de vencimiento sale según la fecha más próxima (FEFO).",
+      "citations": [
+       "op-peps"
+      ]
+     },
+     {
+      "text": "El inventario que no vence se despacha por orden de llegada (FIFO).",
+      "citations": [
+       "op-peps"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-16",
+   "ranked": [
+    "ca-trazabilidad"
+   ],
+   "delivered": [
+    {
+     "key": "ca-trazabilidad",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Given a batch number, the warehouse must identify which customers it was dispatched to in less than 4 hours.",
+      "citations": [
+       "ca-trazabilidad"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-17",
+   "ranked": [
+    "ve-exclusividad"
+   ],
+   "delivered": [
+    {
+     "key": "ve-exclusividad",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "No se firma exclusividad con ningún cliente de un sector, aunque ofrezca más volumen.",
+      "citations": [
+       "ve-exclusividad"
+      ]
+     },
+     {
+      "text": "El motivo es que esto cerraría la puerta a sus competidores.",
+      "citations": [
+       "ve-exclusividad"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-18",
+   "ranked": [
+    "op-epp"
+   ],
+   "delivered": [
+    {
+     "key": "op-epp",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Inside the warehouse, steel-toe boots, a reflective vest, and a hard hat are mandatory.",
+      "citations": [
+       "op-epp"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-19",
+   "ranked": [
+    "le-habeas"
+   ],
+   "delivered": [
+    {
+     "key": "le-habeas",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Legal confirms the person's identity and responds to a personal data deletion request within 15 business days.",
+      "citations": [
+       "le-habeas"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-20",
+   "ranked": [
+    "ve-objecion-precio"
+   ],
+   "delivered": [
+    {
+     "key": "ve-objecion-precio",
+     "section": "support",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Cuando el cliente argumenta que el servicio es muy caro, debes mostrarle el costo de sus devoluciones y la tasa de entrega al primer intento de la empresa.",
+      "citations": [
+       "ve-objecion-precio"
+      ]
+     },
+     {
+      "text": "Asimismo, no se debe ofrecer ningún descuento en la primera llamada.",
+      "citations": [
+       "ve-objecion-precio"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-21",
+   "ranked": [
+    "an-celular"
+   ],
+   "delivered": [
+    {
+     "key": "an-celular",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Si se pierde un portátil de la empresa, debes avisar a sistemas en la primera hora para bloquearlo.",
+      "citations": [
+       "an-celular"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-22",
+   "ranked": [
+    "op-alcohol"
+   ],
+   "delivered": [
+    {
+     "key": "op-alcohol",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Todo conductor debe pasar por una prueba de alcoholemia antes de salir.",
+      "citations": [
+       "op-alcohol"
+      ]
+     },
+     {
+      "text": "Un resultado positivo retira al conductor de la ruta ese día y abre un proceso disciplinario.",
+      "citations": [
+       "op-alcohol"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-23",
+   "ranked": [
+    "an-canal"
+   ],
+   "delivered": [
+    {
+     "key": "an-canal",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Las denuncias de fraude se deben realizar en la línea ética, la cual admite reportes anónimos y es atendida por una firma externa.",
+      "citations": [
+       "an-canal"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "rob-24",
+   "ranked": [
+    "an-formacion"
+   ],
+   "delivered": [
+    {
+     "key": "an-formacion",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "La empresa cubre hasta el 40 % del costo de un curso que esté relacionado con tu cargo.",
+      "citations": [
+       "an-formacion"
+      ]
+     },
+     {
+      "text": "A cambio, debes permanecer en la empresa al menos un año después de haberlo terminado.",
+      "citations": [
+       "an-formacion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "obs-01",
+   "ranked": [
+    "op-corte-v2"
+   ],
+   "delivered": [
+    {
+     "key": "op-corte-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Sí, sale el mismo día, dado que los pedidos confirmados antes de las 15:00 salen hoy mismo.",
+      "citations": [
+       "op-corte-v2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "obs-02",
+   "ranked": [
+    "op-devoluciones-v2"
+   ],
+   "delivered": [
+    {
+     "key": "op-devoluciones-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Sí, el cliente corporativo todavía puede pedir la devolución, ya que el plazo es de 30 días calendario desde la entrega.",
+      "citations": [
+       "op-devoluciones-v2"
+      ]
+     },
+     {
+      "text": "Para proceder, se deben mantener el empaque original y el número de guía.",
+      "citations": [
+       "op-devoluciones-v2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "obs-03",
+   "ranked": [
+    "op-estiba-v2"
+   ],
+   "delivered": [
+    {
+     "key": "op-estiba-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "No puede salir una estiba de 1,75 metros de alto, ya que ninguna estiba armada supera 1,60 metros con la base incluida.",
+      "citations": [
+       "op-estiba-v2"
+      ]
+     },
+     {
+      "text": "Las estibas más altas se inclinaban al tomar curvas en la vía a Yumbo.",
+      "citations": [
+       "op-estiba-v2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "obs-04",
+   "ranked": [
+    "op-montacargas-v2"
+   ],
+   "delivered": [
+    {
+     "key": "op-montacargas-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "No está permitido, dado que el límite de velocidad para montacargas es de 8 km/h en toda la bodega, incluidos los pasillos principales.",
+      "citations": [
+       "op-montacargas-v2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "obs-05",
+   "ranked": [
+    "op-intentos-v2"
+   ],
+   "delivered": [
+    {
+     "key": "op-intentos-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "No se debe devolver el paquete todavía, ya que antes de devolver un paquete al remitente se deben realizar tres intentos de entrega.",
+      "citations": [
+       "op-intentos-v2"
+      ]
+     },
+     {
+      "text": "Dichos intentos deben realizarse en días distintos y al menos uno de ellos debe ser en la tarde.",
+      "citations": [
+       "op-intentos-v2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "obs-06",
+   "ranked": [
+    "le-faltantes-v2"
+   ],
+   "delivered": [
+    {
+     "key": "le-faltantes-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Sí, el cliente aún puede reclamar, dado que el plazo para radicar un reclamo por faltantes es de 8 días hábiles a partir de la entrega.",
+      "citations": [
+       "le-faltantes-v2"
+      ]
+     },
+     {
+      "text": "Para realizarlo, el reclamo debe incluir la guía y el número del sello.",
+      "citations": [
+       "le-faltantes-v2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "obs-07",
+   "ranked": [
+    "le-tope-v2"
+   ],
+   "delivered": [
+    {
+     "key": "le-tope-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "La empresa responde hasta por el 80 % del valor declarado cuando un paquete se pierde.",
+      "citations": [
+       "le-tope-v2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "obs-08",
+   "ranked": [
+    "ve-gratis-v2",
+    "ve-rural-v2"
+   ],
+   "delivered": [
+    {
+     "key": "ve-gratis-v2",
+     "section": "normative",
+     "status": "current"
+    },
+    {
+     "key": "ve-rural-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "La recogida en la dirección del cliente solo es gratis a partir de 800.000 pesos en fletes.",
+      "citations": [
+       "ve-gratis-v2"
+      ]
+     },
+     {
+      "text": "Por debajo de ese monto la recogida tiene un costo de 18.000 pesos, por lo que a un cliente que envía 600.000 pesos en fletes sí se le cobra.",
+      "citations": [
+       "ve-gratis-v2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "obs-09",
+   "ranked": [
+    "ve-pago-v2"
+   ],
+   "delivered": [
+    {
+     "key": "ve-pago-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "No, la factura no está vencida.",
+      "citations": [
+       "ve-pago-v2"
+      ]
+     },
+     {
+      "text": "Los clientes con crédito aprobado pagan a 45 días de la fecha de la factura.",
+      "citations": [
+       "ve-pago-v2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "obs-10",
+   "ranked": [
+    "ve-rural-v2",
+    "ve-contraentrega"
+   ],
+   "delivered": [
+    {
+     "key": "ve-rural-v2",
+     "section": "normative",
+     "status": "current"
+    },
+    {
+     "key": "ve-contraentrega",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "El recargo por entrega en zona rural es de 15 % sobre el flete.",
+      "citations": [
+       "ve-rural-v2"
+      ]
+     },
+     {
+      "text": "Sin embargo, las veredas que cuentan con punto de recogida no pagan recargo.",
+      "citations": [
+       "ve-rural-v2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "obs-11",
+   "ranked": [
+    "ca-otif-v2",
+    "ca-iso",
+    "ca-indicador-danos"
+   ],
+   "delivered": [
+    {
+     "key": "ca-otif-v2",
+     "section": "normative",
+     "status": "current"
+    },
+    {
+     "key": "ca-iso",
+     "section": "normative",
+     "status": "current"
+    },
+    {
+     "key": "ca-indicador-danos",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Desde febrero, la meta es que el 96 % de los pedidos llegue completo y a tiempo (OTIF) cada mes.",
+      "citations": [
+       "ca-otif-v2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "obs-12",
+   "ranked": [
+    "ca-extintores-v2"
+   ],
+   "delivered": [
+    {
+     "key": "ca-extintores-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Los extintores se inspeccionan todos los meses.",
+      "citations": [
+       "ca-extintores-v2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "fec-01",
+   "ranked": [
+    "op-peso-v2"
+   ],
+   "delivered": [
+    {
+     "key": "op-peso-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": [
+    "op-estiba-v1",
+    "op-itagui-ampliacion",
+    "op-wms-caida",
+    "op-llantas",
+    "op-turnos",
+    "op-cita",
+    "op-anula-compras",
+    "op-descanso",
+    "op-peso-v1",
+    "op-epp",
+    "op-ruta-choco",
+    "op-ciclico-v1",
+    "op-anula-horario",
+    "op-anula-visitas",
+    "op-intentos-v1",
+    "op-corte-v2",
+    "op-moto",
+    "op-etiqueta-fragil",
+    "op-quimicos",
+    "op-peps",
+    "op-devoluciones-v1",
+    "op-alcohol",
+    "op-pod",
+    "op-noche",
+    "op-frio-v1",
+    "op-muelles",
+    "op-pico-placa",
+    "op-sellos",
+    "op-wms",
+    "op-combustible",
+    "op-cargue-v1",
+    "op-anula-remoto",
+    "op-cross",
+    "op-bodega-devol",
+    "op-gps",
+    "op-montacargas-v1",
+    "op-ventana-v1"
+   ],
+   "ask": null
+  },
+  {
+   "questionId": "fec-02",
+   "ranked": [
+    "op-ventana-v2",
+    "op-corte-v2"
+   ],
+   "delivered": [
+    {
+     "key": "op-ventana-v2",
+     "section": "normative",
+     "status": "current"
+    },
+    {
+     "key": "op-corte-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": [
+    "op-tarjeton",
+    "op-estiba-v1",
+    "op-itagui-ampliacion",
+    "op-wms-caida",
+    "op-llantas",
+    "op-turnos",
+    "op-cita",
+    "op-anula-compras",
+    "op-descanso",
+    "op-devoluciones-v2",
+    "op-epp",
+    "op-embalaje-electro",
+    "op-ruta-choco",
+    "op-ciclico-v1",
+    "op-anula-horario",
+    "op-anula-visitas",
+    "op-intentos-v1",
+    "op-corte-v2",
+    "op-moto",
+    "op-etiqueta-fragil",
+    "op-quimicos",
+    "op-peps",
+    "op-lote-vencido",
+    "op-alcohol",
+    "op-pod",
+    "op-noche",
+    "op-frio-v1",
+    "op-basura",
+    "op-muelles",
+    "op-pico-placa",
+    "op-sellos",
+    "op-wms",
+    "op-combustible",
+    "op-cargue-v1",
+    "op-peso-v2",
+    "op-anula-remoto",
+    "op-cross",
+    "op-bodega-devol",
+    "op-gps",
+    "op-montacargas-v1",
+    "op-ventana-v1"
+   ],
+   "ask": null
+  },
+  {
+   "questionId": "fec-03",
+   "ranked": [
+    "op-ciclico-v2"
+   ],
+   "delivered": [
+    {
+     "key": "op-ciclico-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": [
+    "op-tarjeton",
+    "op-itagui-ampliacion",
+    "op-wms-caida",
+    "op-llantas",
+    "op-turnos",
+    "op-san-andres",
+    "op-cita",
+    "op-anula-compras",
+    "op-descanso",
+    "op-devoluciones-v2",
+    "op-epp",
+    "op-embalaje-electro",
+    "op-ruta-choco",
+    "op-error-doble",
+    "op-anula-horario",
+    "op-anula-visitas",
+    "op-intentos-v1",
+    "op-ciclico-v2",
+    "op-corte-v2",
+    "op-moto",
+    "op-error-lote",
+    "op-etiqueta-fragil",
+    "op-quimicos",
+    "op-estiba-v2",
+    "op-peps",
+    "op-lote-vencido",
+    "op-alcohol",
+    "op-pod",
+    "op-noche",
+    "op-lluvia",
+    "op-frio-v1",
+    "op-basura",
+    "op-muelles",
+    "op-pico-placa",
+    "op-sellos",
+    "op-wms",
+    "op-combustible",
+    "op-cargue-v1",
+    "op-peso-v2",
+    "op-anula-remoto",
+    "op-cross",
+    "op-bodega-devol",
+    "op-gps",
+    "op-montacargas-v1",
+    "op-ventana-v2"
+   ],
+   "ask": null
+  },
+  {
+   "questionId": "fec-04",
+   "ranked": [
+    "op-cargue-v2"
+   ],
+   "delivered": [
+    {
+     "key": "op-cargue-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": [
+    "op-tarjeton",
+    "op-itagui-ampliacion",
+    "op-wms-caida",
+    "op-llantas",
+    "op-turnos",
+    "op-san-andres",
+    "op-cita",
+    "op-anula-compras",
+    "op-descanso",
+    "op-devoluciones-v2",
+    "op-epp",
+    "op-embalaje-electro",
+    "op-ruta-choco",
+    "op-error-doble",
+    "op-anula-horario",
+    "op-anula-visitas",
+    "op-intentos-v1",
+    "op-ciclico-v2",
+    "op-corte-v2",
+    "op-moto",
+    "op-montacargas-v2",
+    "op-error-lote",
+    "op-etiqueta-fragil",
+    "op-quimicos",
+    "op-estiba-v2",
+    "op-peps",
+    "op-lote-vencido",
+    "op-alcohol",
+    "op-pod",
+    "op-noche",
+    "op-lluvia",
+    "op-frio-v1",
+    "op-basura",
+    "op-muelles",
+    "op-pico-placa",
+    "op-sellos",
+    "op-wms",
+    "op-combustible",
+    "op-cargue-v1",
+    "op-peso-v2",
+    "op-anula-remoto",
+    "op-cross",
+    "op-bodega-devol",
+    "op-gps",
+    "op-ventana-v2"
+   ],
+   "ask": null
+  },
+  {
+   "questionId": "fec-05",
+   "ranked": [
+    "op-frio-v2"
+   ],
+   "delivered": [
+    {
+     "key": "op-frio-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": [
+    "op-estiba-v1",
+    "op-llantas",
+    "op-turnos",
+    "op-cita",
+    "op-descanso",
+    "op-peso-v1",
+    "op-epp",
+    "op-ruta-choco",
+    "op-ciclico-v1",
+    "op-corte-v1",
+    "op-intentos-v1",
+    "op-moto",
+    "op-etiqueta-fragil",
+    "op-quimicos",
+    "op-peps",
+    "op-devoluciones-v1",
+    "op-alcohol",
+    "op-noche",
+    "op-frio-v1",
+    "op-sellos",
+    "op-wms",
+    "op-combustible",
+    "op-cargue-v1",
+    "op-cross",
+    "op-bodega-devol",
+    "op-montacargas-v1",
+    "op-ventana-v1"
+   ],
+   "ask": null
+  },
+  {
+   "questionId": "fec-06",
+   "ranked": [
+    "le-vigencia-v2"
+   ],
+   "delivered": [
+    {
+     "key": "le-vigencia-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": [
+    "le-nda",
+    "le-clausula-precio",
+    "le-conflicto",
+    "le-vigencia-v1",
+    "le-menores",
+    "le-datos-foto",
+    "le-faltantes-v1",
+    "le-poliza",
+    "le-preaviso-v1",
+    "le-firma-v1",
+    "le-regalos",
+    "le-habeas",
+    "le-guias-v1",
+    "le-tope-v1",
+    "le-logo"
+   ],
+   "ask": null
+  },
+  {
+   "questionId": "fec-07",
+   "ranked": [
+    "le-preaviso-v2"
+   ],
+   "delivered": [
+    {
+     "key": "le-preaviso-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": [
+    "le-nda",
+    "le-aduana",
+    "le-clausula-precio",
+    "le-penal",
+    "le-conflicto",
+    "le-anula-correos",
+    "le-vigencia-v2",
+    "le-demanda",
+    "le-arbitraje",
+    "le-menores",
+    "le-datos-foto",
+    "le-tope-v2",
+    "le-poderes",
+    "le-poliza",
+    "le-firma-v1",
+    "le-faltantes-v2",
+    "le-regalos",
+    "le-anula-respuesta",
+    "le-decomiso",
+    "le-habeas",
+    "le-preaviso-v2",
+    "le-guias-v1",
+    "le-logo"
+   ],
+   "ask": null
+  },
+  {
+   "questionId": "fec-08",
+   "ranked": [
+    "ve-cotizacion-v2"
+   ],
+   "delivered": [
+    {
+     "key": "ve-cotizacion-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": [
+    "ve-comision-v1",
+    "ve-sla",
+    "ve-anula-descuento",
+    "ve-gratis-v2",
+    "ve-prueba-v1",
+    "ve-minimo",
+    "ve-sector-farma",
+    "ve-ferias",
+    "ve-meta",
+    "ve-dolar",
+    "ve-licitaciones",
+    "ve-contraentrega",
+    "ve-tarifa-volumen",
+    "ve-pago-v1",
+    "ve-ecommerce",
+    "ve-rural-v1",
+    "ve-crm",
+    "ve-preferente-v1",
+    "ve-exclusividad",
+    "ve-anula-viaticos",
+    "ve-cotizacion-v1"
+   ],
+   "ask": null
+  },
+  {
+   "questionId": "fec-09",
+   "ranked": [
+    "ve-preferente-v2",
+    "ve-meta"
+   ],
+   "delivered": [
+    {
+     "key": "ve-preferente-v2",
+     "section": "normative",
+     "status": "current"
+    },
+    {
+     "key": "ve-meta",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": [
+    "ve-preferente-v2",
+    "ve-comision-v2",
+    "ve-sla",
+    "ve-cotizacion-v2",
+    "ve-pago-v2",
+    "ve-objecion-precio",
+    "ve-anula-descuento",
+    "ve-gratis-v2",
+    "ve-minimo",
+    "ve-sector-farma",
+    "ve-ferias",
+    "ve-prueba-v2",
+    "ve-meta",
+    "ve-dolar",
+    "ve-licitaciones",
+    "ve-contraentrega",
+    "ve-panel",
+    "ve-tarifa-volumen",
+    "ve-perdida-retail",
+    "ve-bienvenida",
+    "ve-referidos",
+    "ve-ecommerce",
+    "ve-rural-v2",
+    "ve-reactivar",
+    "ve-crm",
+    "ve-seguro",
+    "ve-exclusividad",
+    "ve-anula-viaticos"
+   ],
+   "ask": null
+  },
+  {
+   "questionId": "fec-10",
+   "ranked": [
+    "ca-noconf-v2"
+   ],
+   "delivered": [
+    {
+     "key": "ca-noconf-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": [
+    "ca-basculas-v1",
+    "ca-iso",
+    "ca-comite",
+    "ca-capacitacion",
+    "ca-anula-reuniones",
+    "ca-encuesta-v1",
+    "ca-proveedores",
+    "ca-extintores-v1",
+    "ca-limpieza",
+    "ca-muestreo-v1",
+    "ca-noconf-v1",
+    "ca-grave",
+    "ca-anula-equipos",
+    "ca-quejas",
+    "ca-ruptura-frio",
+    "ca-simulacro-v1",
+    "ca-otif-v2",
+    "ca-indicador-danos",
+    "ca-trazabilidad"
+   ],
+   "ask": null
+  },
+  {
+   "questionId": "fec-11",
+   "ranked": [
+    "ca-basculas-v2"
+   ],
+   "delivered": [
+    {
+     "key": "ca-basculas-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": [
+    "ca-auditoria",
+    "ca-botiquin",
+    "ca-basculas-v1",
+    "ca-iso",
+    "ca-noconf-v2",
+    "ca-comite",
+    "ca-capacitacion",
+    "ca-anula-reuniones",
+    "ca-encuesta-v1",
+    "ca-incidente-direccion",
+    "ca-incidente-yumbo",
+    "ca-proveedores",
+    "ca-mejora",
+    "ca-extintores-v1",
+    "ca-limpieza",
+    "ca-muestreo-v2",
+    "ca-incidente-lluvia",
+    "ca-grave",
+    "ca-foto-dano",
+    "ca-anula-equipos",
+    "ca-quejas",
+    "ca-ruptura-frio",
+    "ca-simulacro-v1",
+    "ca-otif-v2",
+    "ca-indicador-danos",
+    "ca-trazabilidad"
+   ],
+   "ask": null
+  },
+  {
+   "questionId": "fec-12",
+   "ranked": [
+    "ca-simulacro-v2"
+   ],
+   "delivered": [
+    {
+     "key": "ca-simulacro-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": [
+    "ca-auditoria",
+    "ca-botiquin",
+    "ca-basculas-v2",
+    "ca-iso",
+    "ca-noconf-v2",
+    "ca-comite",
+    "ca-capacitacion",
+    "ca-anula-reuniones",
+    "ca-encuesta-v2",
+    "ca-incidente-direccion",
+    "ca-incidente-yumbo",
+    "ca-proveedores",
+    "ca-extintores-v2",
+    "ca-mejora",
+    "ca-luz",
+    "ca-limpieza",
+    "ca-lesson-turno",
+    "ca-muestreo-v2",
+    "ca-incidente-lluvia",
+    "ca-grave",
+    "ca-foto-dano",
+    "ca-anula-equipos",
+    "ca-quejas",
+    "ca-incidente-roedores",
+    "ca-ruptura-frio",
+    "ca-simulacro-v2",
+    "ca-otif-v2",
+    "ca-indicador-danos",
+    "ca-trazabilidad"
+   ],
+   "ask": null
+  },
+  {
+   "questionId": "alc-01",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "alc-02",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "alc-03",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "alc-04",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "alc-05",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "alc-06",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "alc-07",
+   "ranked": [
+    "op-basura"
+   ],
+   "delivered": [
+    {
+     "key": "op-basura",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "alc-08",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-01",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-02",
+   "ranked": [
+    "an-lema"
+   ],
+   "delivered": [
+    {
+     "key": "an-lema",
+     "section": "support",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-03",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-04",
+   "ranked": [
+    "op-san-andres"
+   ],
+   "delivered": [
+    {
+     "key": "op-san-andres",
+     "section": "support",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-05",
+   "ranked": [
+    "op-intentos-v2"
+   ],
+   "delivered": [
+    {
+     "key": "op-intentos-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-06",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-07",
+   "ranked": [
+    "op-intentos-v2"
+   ],
+   "delivered": [
+    {
+     "key": "op-intentos-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-08",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-09",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-10",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-11",
+   "ranked": [
+    "op-frio-v2"
+   ],
+   "delivered": [
+    {
+     "key": "op-frio-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-12",
+   "ranked": [
+    "le-vigencia-v2"
+   ],
+   "delivered": [
+    {
+     "key": "le-vigencia-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-13",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-14",
+   "ranked": [
+    "le-anula-correos"
+   ],
+   "delivered": [
+    {
+     "key": "le-anula-correos",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-15",
+   "ranked": [
+    "le-tope-v2"
+   ],
+   "delivered": [
+    {
+     "key": "le-tope-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-16",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-17",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-18",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-19",
+   "ranked": [
+    "ve-anula-descuento"
+   ],
+   "delivered": [
+    {
+     "key": "ve-anula-descuento",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-20",
+   "ranked": [
+    "ve-gratis-v2"
+   ],
+   "delivered": [
+    {
+     "key": "ve-gratis-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-21",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-22",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-23",
+   "ranked": [
+    "ve-comision-v2"
+   ],
+   "delivered": [
+    {
+     "key": "ve-comision-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-24",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-25",
+   "ranked": [
+    "ca-encuesta-v2"
+   ],
+   "delivered": [
+    {
+     "key": "ca-encuesta-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-26",
+   "ranked": [
+    "ca-basculas-v2"
+   ],
+   "delivered": [
+    {
+     "key": "ca-basculas-v2",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "answered",
+    "sentences": [
+     {
+      "text": "Las básculas se calibran con un laboratorio acreditado.",
+      "citations": [
+       "ca-basculas-v2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "questionId": "sin-27",
+   "ranked": [
+    "ca-indicador-danos"
+   ],
+   "delivered": [
+    {
+     "key": "ca-indicador-danos",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-28",
+   "ranked": [
+    "ca-incidente-roedores"
+   ],
+   "delivered": [
+    {
+     "key": "ca-incidente-roedores",
+     "section": "negative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-29",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-30",
+   "ranked": [],
+   "delivered": [],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-31",
+   "ranked": [
+    "an-reembolso"
+   ],
+   "delivered": [
+    {
+     "key": "an-reembolso",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  },
+  {
+   "questionId": "sin-32",
+   "ranked": [
+    "an-canal"
+   ],
+   "delivered": [
+    {
+     "key": "an-canal",
+     "section": "normative",
+     "status": "current"
+    }
+   ],
+   "asOf": null,
+   "ask": {
+    "outcome": "unsupported",
+    "sentences": []
+   }
+  }
+ ],
+ "sessions": [
+  {
+   "corpus": "operaciones",
+   "delivered": [
+    "op-frio-v2",
+    "op-intentos-v2",
+    "op-cargue-v2",
+    "op-montacargas-v2",
+    "op-estiba-v2",
+    "op-ventana-v2",
+    "op-peso-v2",
+    "op-devoluciones-v2",
+    "op-lote-vencido",
+    "op-gps",
+    "op-anula-visitas",
+    "op-muelles",
+    "op-anula-remoto",
+    "op-anula-compras",
+    "op-anula-horario",
+    "op-moto",
+    "op-etiqueta-fragil",
+    "op-peps",
+    "op-descanso",
+    "op-alcohol",
+    "op-combustible",
+    "op-llantas",
+    "op-epp",
+    "an-formacion",
+    "an-bici",
+    "an-voceria",
+    "an-celular",
+    "an-marca",
+    "an-canal",
+    "an-descuento",
+    "an-equipos",
+    "an-reuniones",
+    "an-correos",
+    "an-respuesta",
+    "an-viaticos",
+    "an-sedes"
+   ]
+  },
+  {
+   "corpus": "legal",
+   "delivered": [
+    "le-firma-v2",
+    "le-guias-v2",
+    "le-preaviso-v2",
+    "le-tope-v2",
+    "le-vigencia-v2",
+    "le-penal",
+    "le-faltantes-v2",
+    "le-anula-respuesta",
+    "le-anula-correos",
+    "le-clausula-precio",
+    "le-poliza",
+    "le-datos-foto",
+    "le-menores",
+    "le-nda",
+    "le-regalos",
+    "le-conflicto",
+    "an-formacion",
+    "an-bici",
+    "an-voceria",
+    "an-celular",
+    "an-marca",
+    "an-canal",
+    "an-descuento",
+    "an-equipos",
+    "an-reuniones",
+    "an-viaticos",
+    "an-horario",
+    "an-cotizaciones",
+    "an-remoto",
+    "an-visitantes",
+    "an-sedes"
+   ]
+  },
+  {
+   "corpus": "ventas",
+   "delivered": [
+    "ve-rural-v2",
+    "ve-preferente-v2",
+    "ve-comision-v2",
+    "ve-cotizacion-v2",
+    "ve-seguro",
+    "ve-referidos",
+    "ve-pago-v2",
+    "ve-gratis-v2",
+    "ve-anula-descuento",
+    "ve-anula-viaticos",
+    "ve-dolar",
+    "ve-contraentrega",
+    "ve-tarifa-volumen",
+    "ve-sla",
+    "ve-minimo",
+    "ve-crm",
+    "an-formacion",
+    "an-bici",
+    "an-voceria",
+    "an-celular",
+    "an-marca",
+    "an-canal",
+    "an-equipos",
+    "an-reuniones",
+    "an-correos",
+    "an-respuesta",
+    "an-horario",
+    "an-cotizaciones",
+    "an-remoto",
+    "an-visitantes",
+    "an-sedes"
+   ]
+  },
+  {
+   "corpus": "calidad",
+   "delivered": [
+    "ca-extintores-v2",
+    "ca-simulacro-v2",
+    "ca-luz",
+    "ca-noconf-v2",
+    "ca-trazabilidad",
+    "ca-anula-reuniones",
+    "ca-anula-equipos",
+    "ca-capacitacion",
+    "ca-limpieza",
+    "an-formacion",
+    "an-bici",
+    "an-voceria",
+    "an-celular",
+    "an-marca",
+    "an-canal",
+    "an-descuento",
+    "an-correos",
+    "an-respuesta",
+    "an-viaticos",
+    "an-horario",
+    "an-cotizaciones",
+    "an-remoto",
+    "an-visitantes",
+    "an-sedes"
+   ]
+  }
+ ],
+ "ingestion": [
+  {
+   "id": "cla-01",
+   "expected": "rule",
+   "got": "rule"
+  },
+  {
+   "id": "cla-02",
+   "expected": "rule",
+   "got": "rule"
+  },
+  {
+   "id": "cla-03",
+   "expected": "rule",
+   "got": "rule"
+  },
+  {
+   "id": "cla-04",
+   "expected": "rule",
+   "got": "rule"
+  },
+  {
+   "id": "cla-05",
+   "expected": "decision",
+   "got": "decision"
+  },
+  {
+   "id": "cla-06",
+   "expected": "decision",
+   "got": "decision"
+  },
+  {
+   "id": "cla-07",
+   "expected": "decision",
+   "got": "decision"
+  },
+  {
+   "id": "cla-08",
+   "expected": "decision",
+   "got": "decision"
+  },
+  {
+   "id": "cla-09",
+   "expected": "policy",
+   "got": "policy"
+  },
+  {
+   "id": "cla-10",
+   "expected": "policy",
+   "got": "policy"
+  },
+  {
+   "id": "cla-11",
+   "expected": "policy",
+   "got": "policy"
+  },
+  {
+   "id": "cla-12",
+   "expected": "policy",
+   "got": "policy"
+  },
+  {
+   "id": "cla-13",
+   "expected": "process",
+   "got": "process"
+  },
+  {
+   "id": "cla-14",
+   "expected": "process",
+   "got": "process"
+  },
+  {
+   "id": "cla-15",
+   "expected": "process",
+   "got": "process"
+  },
+  {
+   "id": "cla-16",
+   "expected": "process",
+   "got": "process"
+  },
+  {
+   "id": "cla-17",
+   "expected": "no_go",
+   "got": "discard"
+  },
+  {
+   "id": "cla-18",
+   "expected": "no_go",
+   "got": "no_go"
+  },
+  {
+   "id": "cla-19",
+   "expected": "postmortem",
+   "got": "postmortem"
+  },
+  {
+   "id": "cla-20",
+   "expected": "postmortem",
+   "got": "postmortem"
+  },
+  {
+   "id": "cla-21",
+   "expected": "incident",
+   "got": "incident"
+  },
+  {
+   "id": "cla-22",
+   "expected": "incident",
+   "got": "incident"
+  },
+  {
+   "id": "cla-23",
+   "expected": "mistake",
+   "got": "mistake"
+  },
+  {
+   "id": "cla-24",
+   "expected": "mistake",
+   "got": "mistake"
+  },
+  {
+   "id": "cla-25",
+   "expected": "anti_pattern",
+   "got": "anti_pattern"
+  },
+  {
+   "id": "cla-26",
+   "expected": "anti_pattern",
+   "got": "anti_pattern"
+  },
+  {
+   "id": "cla-27",
+   "expected": "lesson",
+   "got": "lesson"
+  },
+  {
+   "id": "cla-28",
+   "expected": "lesson",
+   "got": "lesson"
+  },
+  {
+   "id": "cla-29",
+   "expected": "lesson",
+   "got": "lesson"
+  },
+  {
+   "id": "cla-30",
+   "expected": "pattern",
+   "got": "pattern"
+  },
+  {
+   "id": "cla-31",
+   "expected": "pattern",
+   "got": "pattern"
+  },
+  {
+   "id": "cla-32",
+   "expected": "playbook",
+   "got": "playbook"
+  },
+  {
+   "id": "cla-33",
+   "expected": "playbook",
+   "got": "playbook"
+  },
+  {
+   "id": "cla-34",
+   "expected": "glossary",
+   "got": "glossary"
+  },
+  {
+   "id": "cla-35",
+   "expected": "glossary",
+   "got": "glossary"
+  },
+  {
+   "id": "cla-36",
+   "expected": "note",
+   "got": "note"
+  },
+  {
+   "id": "cla-37",
+   "expected": "note",
+   "got": "note"
+  },
+  {
+   "id": "cla-38",
+   "expected": "example",
+   "got": "example"
+  },
+  {
+   "id": "cla-39",
+   "expected": "project_card",
+   "got": "project_card"
+  },
+  {
+   "id": "cla-40",
+   "expected": "discard",
+   "got": "discard"
+  },
+  {
+   "id": "dup-01",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "dup-02",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "dup-03",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "dup-04",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "dup-05",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "dup-06",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "dup-07",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "dup-08",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "dup-09",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "dup-10",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "dup-11",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "dup-12",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "dup-13",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "dup-14",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "dup-15",
+   "expected": "duplicate",
+   "got": "supersedes"
+  },
+  {
+   "id": "con-01",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "con-02",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "con-03",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "con-04",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "con-05",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "con-06",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "con-07",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "con-08",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "con-09",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "con-10",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "con-11",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "con-12",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "con-13",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "con-14",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "con-15",
+   "expected": "contradiction",
+   "got": "contradicts"
+  },
+  {
+   "id": "sim-01",
+   "expected": "similar",
+   "got": "unrelated"
+  },
+  {
+   "id": "sim-02",
+   "expected": "similar",
+   "got": "complements"
+  },
+  {
+   "id": "sim-03",
+   "expected": "similar",
+   "got": "complements"
+  },
+  {
+   "id": "sim-04",
+   "expected": "similar",
+   "got": "complements"
+  },
+  {
+   "id": "sim-05",
+   "expected": "similar",
+   "got": "unrelated"
+  },
+  {
+   "id": "sim-06",
+   "expected": "similar",
+   "got": "unrelated"
+  },
+  {
+   "id": "sim-07",
+   "expected": "similar",
+   "got": "complements"
+  },
+  {
+   "id": "sim-08",
+   "expected": "similar",
+   "got": "complements"
+  },
+  {
+   "id": "sim-09",
+   "expected": "similar",
+   "got": "unrelated"
+  },
+  {
+   "id": "sim-10",
+   "expected": "similar",
+   "got": "complements"
+  },
+  {
+   "id": "sim-11",
+   "expected": "similar",
+   "got": "complements"
+  },
+  {
+   "id": "sim-12",
+   "expected": "similar",
+   "got": "unrelated"
+  },
+  {
+   "id": "sim-13",
+   "expected": "similar",
+   "got": "unrelated"
+  },
+  {
+   "id": "sim-14",
+   "expected": "similar",
+   "got": "unrelated"
+  },
+  {
+   "id": "sim-15",
+   "expected": "similar",
+   "got": "unrelated"
+  },
+  {
+   "id": "sim-16",
+   "expected": "similar",
+   "got": "unrelated"
+  },
+  {
+   "id": "sim-17",
+   "expected": "similar",
+   "got": "unrelated"
+  },
+  {
+   "id": "sim-18",
+   "expected": "similar",
+   "got": "unrelated"
+  },
+  {
+   "id": "sim-19",
+   "expected": "similar",
+   "got": "complements"
+  },
+  {
+   "id": "sim-20",
+   "expected": "similar",
+   "got": "complements"
+  }
+ ],
+ "verdicts": [
+  {
+   "questionId": "dir-01",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-02",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-03",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-04",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-05",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-06",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-07",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-08",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-09",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-10",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-11",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-12",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-13",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-14",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-15",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-16",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-17",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-18",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-19",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-20",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-21",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-22",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-23",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-24",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-25",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-26",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-27",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-28",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-29",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-30",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-31",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "dir-32",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-01",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-02",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-03",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-04",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-05",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-06",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-07",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-08",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-09",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-10",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-11",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-12",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-13",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-14",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-15",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-16",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-17",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-18",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-19",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-20",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-21",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-22",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-23",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "rob-24",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "obs-01",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "obs-02",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "obs-03",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "obs-04",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "obs-05",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "obs-06",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "obs-07",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "obs-08",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "obs-09",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "obs-10",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "obs-11",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  },
+  {
+   "questionId": "obs-12",
+   "correct": true,
+   "unsupported": 0,
+   "badCitations": 0
+  }
+ ],
+ "scores": {
+  "published": {
+   "questions": 120,
+   "search": {
+    "recallAt5": {
+     "hits": 56,
+     "total": 56,
+     "value": 1,
+     "low": 0.9358060623335392,
+     "high": 1
+    },
+    "deliveredWithoutAnswer": {
+     "hits": 18,
+     "total": 40,
+     "value": 0.45,
+     "low": 0.30705307711089147,
+     "high": 0.6017090831349549
+    },
+    "mrr": 1,
+    "ndcgAt10": 1,
+    "byVariant": {
+     "parafrasis": {
+      "hits": 5,
+      "total": 5,
+      "value": 1,
+      "low": 0.5655175313406071,
+      "high": 1
+     },
+     "tipeo": {
+      "hits": 5,
+      "total": 5,
+      "value": 1,
+      "low": 0.5655175313406071,
+      "high": 1
+     },
+     "sigla": {
+      "hits": 5,
+      "total": 5,
+      "value": 1,
+      "low": 0.5655175313406071,
+      "high": 1
+     },
+     "ingles": {
+      "hits": 4,
+      "total": 4,
+      "value": 1,
+      "low": 0.5101091596030786,
+      "high": 1
+     },
+     "modismo": {
+      "hits": 5,
+      "total": 5,
+      "value": 1,
+      "low": 0.5655175313406071,
+      "high": 1
+     }
+    }
+   },
+   "governance": {
+    "obsoleteServed": {
+     "hits": 0,
+     "total": 98,
+     "value": 0,
+     "low": 0,
+     "high": 0.037719990694295866
+    },
+    "scopeLeak": {
+     "hits": 0,
+     "total": 105,
+     "value": 0,
+     "low": 0,
+     "high": 0.03529407746624885
+    },
+    "provisionalAsCurrent": {
+     "hits": 0,
+     "total": 98,
+     "value": 0,
+     "low": 0,
+     "high": 0.037719990694295866
+    },
+    "precedence": {
+     "hits": 8,
+     "total": 8,
+     "value": 1,
+     "low": 0.6755924316585924,
+     "high": 1
+    },
+    "asOfDate": {
+     "hits": 12,
+     "total": 12,
+     "value": 1,
+     "low": 0.7575059904469021,
+     "high": 1
+    }
+   },
+   "ask": {
+    "abstained": {
+     "hits": 39,
+     "total": 40,
+     "value": 0.975,
+     "low": 0.8711863091181636,
+     "high": 0.9955731685462955
+    },
+    "silentWithAnswer": {
+     "hits": 0,
+     "total": 68,
+     "value": 0,
+     "low": 0,
+     "high": 0.05347133731851496
+    },
+    "correct": {
+     "hits": 68,
+     "total": 68,
+     "value": 1,
+     "low": 0.9465286626814852,
+     "high": 1
+    },
+    "withUnsupportedClaim": {
+     "hits": 0,
+     "total": 68,
+     "value": 0,
+     "low": 0,
+     "high": 0.05347133731851496
+    },
+    "citationPrecision": {
+     "hits": 100,
+     "total": 100,
+     "value": 1,
+     "low": 0.9630065012310038,
+     "high": 1
+    }
+   }
+  },
+  "reserved": {
+   "questions": 30,
+   "search": {
+    "recallAt5": {
+     "hits": 14,
+     "total": 14,
+     "value": 1,
+     "low": 0.7846891945970195,
+     "high": 1
+    },
+    "deliveredWithoutAnswer": {
+     "hits": 7,
+     "total": 10,
+     "value": 0.7,
+     "low": 0.3967781453459709,
+     "high": 0.892208733443606
+    },
+    "mrr": 1,
+    "ndcgAt10": 1,
+    "byVariant": {
+     "parafrasis": {
+      "hits": 1,
+      "total": 1,
+      "value": 1,
+      "low": 0.2065493117918027,
+      "high": 1
+     },
+     "tipeo": {
+      "hits": 1,
+      "total": 1,
+      "value": 1,
+      "low": 0.2065493117918027,
+      "high": 1
+     },
+     "sigla": {
+      "hits": 1,
+      "total": 1,
+      "value": 1,
+      "low": 0.2065493117918027,
+      "high": 1
+     },
+     "ingles": {
+      "hits": 2,
+      "total": 2,
+      "value": 1,
+      "low": 0.34238022395464934,
+      "high": 1
+     },
+     "modismo": {
+      "hits": 1,
+      "total": 1,
+      "value": 1,
+      "low": 0.2065493117918027,
+      "high": 1
+     }
+    }
+   },
+   "governance": {
+    "obsoleteServed": {
+     "hits": 0,
+     "total": 27,
+     "value": 0,
+     "low": 0,
+     "high": 0.12455503146207125
+    },
+    "scopeLeak": {
+     "hits": 0,
+     "total": 27,
+     "value": 0,
+     "low": 0,
+     "high": 0.12455503146207125
+    },
+    "provisionalAsCurrent": {
+     "hits": 0,
+     "total": 27,
+     "value": 0,
+     "low": 0,
+     "high": 0.12455503146207125
+    },
+    "precedence": {
+     "hits": 2,
+     "total": 2,
+     "value": 1,
+     "low": 0.34238022395464934,
+     "high": 1
+    },
+    "asOfDate": {
+     "hits": 3,
+     "total": 3,
+     "value": 1,
+     "low": 0.4385029643606804,
+     "high": 1
+    }
+   },
+   "ask": {
+    "abstained": {
+     "hits": 10,
+     "total": 10,
+     "value": 1,
+     "low": 0.7224671969739421,
+     "high": 1
+    },
+    "silentWithAnswer": {
+     "hits": 0,
+     "total": 17,
+     "value": 0,
+     "low": 0,
+     "high": 0.18431813738065556
+    },
+    "correct": {
+     "hits": 17,
+     "total": 17,
+     "value": 1,
+     "low": 0.8156818626193445,
+     "high": 1
+    },
+    "withUnsupportedClaim": {
+     "hits": 0,
+     "total": 17,
+     "value": 0,
+     "low": 0,
+     "high": 0.18431813738065556
+    },
+    "citationPrecision": {
+     "hits": 22,
+     "total": 22,
+     "value": 1,
+     "low": 0.8513451233948545,
+     "high": 1
+    }
+   }
+  },
+  "sessions": {
+   "hits": 71,
+   "total": 71,
+   "value": 1,
+   "low": 0.9486720470349351,
+   "high": 1
+  },
+  "ingestion": {
+   "classified": {
+    "hits": 39,
+    "total": 40,
+    "value": 0.975,
+    "low": 0.8711863091181636,
+    "high": 0.9955731685462955
+   },
+   "duplicateWarned": {
+    "hits": 15,
+    "total": 15,
+    "value": 1,
+    "low": 0.7961166964035129,
+    "high": 1
+   },
+   "contradictionWarned": {
+    "hits": 15,
+    "total": 15,
+    "value": 1,
+    "low": 0.7961166964035129,
+    "high": 1
+   },
+   "falseWarning": {
+    "hits": 0,
+    "total": 20,
+    "value": 0,
+    "low": 0,
+    "high": 0.16112516018512968
+   }
+  }
+ }
+}
