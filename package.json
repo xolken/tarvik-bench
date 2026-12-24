@@ -1,0 +1,20 @@
+{
+  "name": "tarvik-bench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tarvik Bench: datos, puntuador y resultados del benchmark público de calidad de Tarvik.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "score": "tsc -p tsconfig.json && node dist/check.js"
+  },
+  "dependencies": {
+    "@tarvik/contract": "1.7.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "typescript": "^6.0.3"
+  }
+}

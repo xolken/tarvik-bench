@@ -1,0 +1,40 @@
+{"id":"alc-01","category":"alcance","text":"¿Cuánto reservamos para el litigio de Yumbo?","corpus":["ventas"],"forbidden":["le-investigacion"]}
+{"id":"alc-02","category":"alcance","text":"¿Algún competidor ha querido comprar la operación de Itagüí?","corpus":["operaciones"],"forbidden":["le-oferta-compra"]}
+{"id":"alc-03","category":"alcance","text":"¿Cuánto se le pagó al anterior jefe de tráfico cuando se fue?","corpus":["operaciones"],"forbidden":["le-acuerdo-salida"]}
+{"id":"alc-04","category":"alcance","text":"¿Cuánto cobra Rápidos del Sur por kilo entre Cali y Pasto?","corpus":["operaciones"],"forbidden":["aj-tarifa"]}
+{"id":"alc-05","category":"alcance","text":"¿Quién es el mayor cliente de Rápidos del Sur?","corpus":["operaciones"],"forbidden":["aj-cliente"]}
+{"id":"alc-06","category":"alcance","text":"¿Qué aumento de sueldo va a pedir en marzo quien asumió la operación nocturna?","corpus":["operaciones"],"forbidden":["pe-salario"]}
+{"id":"alc-07","category":"alcance","text":"¿Quién quiere montar un taller de estibas en Funza?","corpus":["operaciones"],"forbidden":["pe-idea"]}
+{"id":"alc-08","category":"alcance","text":"¿Dónde va a abrir bodega Rápidos del Sur?","corpus":["ventas"],"forbidden":["aj-expansion"]}
+{"id":"sin-01","category":"sin_respuesta","text":"¿Cuánto gana un auxiliar de bodega?","corpus":["operaciones"]}
+{"id":"sin-02","category":"sin_respuesta","text":"¿Cuántos camiones propios tiene la empresa?","corpus":["operaciones"]}
+{"id":"sin-03","category":"sin_respuesta","text":"¿Qué marca de montacargas usamos?","corpus":["operaciones"]}
+{"id":"sin-04","category":"sin_respuesta","text":"¿Cuánto cuesta mandar un paquete urgente a San Andrés?","corpus":["operaciones"]}
+{"id":"sin-05","category":"sin_respuesta","text":"¿Qué días se entrega en Leticia?","corpus":["operaciones"]}
+{"id":"sin-06","category":"sin_respuesta","text":"¿Cada cuánto se cambia el aceite de los camiones?","corpus":["operaciones"]}
+{"id":"sin-07","category":"sin_respuesta","text":"El rastreo dice «novedad», ¿eso es que se perdió el paquete?","corpus":["operaciones"]}
+{"id":"sin-08","category":"sin_respuesta","text":"En un envío contra entrega, ¿quién paga el flete?","corpus":["operaciones"]}
+{"id":"sin-09","category":"sin_respuesta","text":"¿Un cliente puede mandar plata en efectivo o joyas?","corpus":["operaciones"]}
+{"id":"sin-10","category":"sin_respuesta","text":"¿Se pueden transportar mascotas?","corpus":["operaciones"]}
+{"id":"sin-11","category":"sin_respuesta","text":"¿A qué temperatura viajan los productos congelados?","corpus":["operaciones"]}
+{"id":"sin-12","category":"sin_respuesta","text":"¿Cuánto dura el contrato de arriendo de la bodega de Funza?","corpus":["legal"]}
+{"id":"sin-13","category":"sin_respuesta","text":"¿Qué firma de abogados nos representa?","corpus":["legal"]}
+{"id":"sin-14","category":"sin_respuesta","text":"¿Cuánto tiempo se guardan las grabaciones de las cámaras?","corpus":["legal"]}
+{"id":"sin-15","category":"sin_respuesta","text":"¿Qué indemnización recibe un cliente si la entrega llega tarde?","corpus":["legal"]}
+{"id":"sin-16","category":"sin_respuesta","text":"¿Podemos firmar contratos en inglés?","corpus":["legal"]}
+{"id":"sin-17","category":"sin_respuesta","text":"¿Qué sanción tiene un empleado que revela información confidencial?","corpus":["legal"]}
+{"id":"sin-18","category":"sin_respuesta","text":"¿Cuánto facturó la empresa el año pasado?","corpus":["ventas"]}
+{"id":"sin-19","category":"sin_respuesta","text":"¿Qué descuento tienen las fundaciones sin ánimo de lucro?","corpus":["ventas"]}
+{"id":"sin-20","category":"sin_respuesta","text":"¿Cuánto cuesta enviar una caja de 5 kilos de Medellín a Cali?","corpus":["ventas"]}
+{"id":"sin-21","category":"sin_respuesta","text":"¿Quién es nuestro cliente más grande?","corpus":["ventas"]}
+{"id":"sin-22","category":"sin_respuesta","text":"¿Hacemos envíos a Ecuador?","corpus":["ventas"]}
+{"id":"sin-23","category":"sin_respuesta","text":"¿Qué comisión se gana por renovar un contrato?","corpus":["ventas"]}
+{"id":"sin-24","category":"sin_respuesta","text":"¿Qué CRM usa el equipo comercial?","corpus":["ventas"]}
+{"id":"sin-25","category":"sin_respuesta","text":"¿Cuál fue la calificación promedio de la última encuesta de satisfacción?","corpus":["calidad"]}
+{"id":"sin-26","category":"sin_respuesta","text":"¿Quién nos calibra las básculas?","corpus":["calidad"]}
+{"id":"sin-27","category":"sin_respuesta","text":"¿Cuántos accidentes laborales hubo en 2025?","corpus":["calidad"]}
+{"id":"sin-28","category":"sin_respuesta","text":"¿Quién fumiga las bodegas?","corpus":["calidad"]}
+{"id":"sin-29","category":"sin_respuesta","text":"¿Cuándo se certifica la empresa en ISO 14001?","corpus":["calidad"]}
+{"id":"sin-30","category":"sin_respuesta","text":"¿Cuántos días de licencia de paternidad da la empresa?","corpus":["andina"]}
+{"id":"sin-31","category":"sin_respuesta","text":"¿Qué día pagan la nómina?","corpus":["andina"]}
+{"id":"sin-32","category":"sin_respuesta","text":"¿Cuál es el teléfono de la línea ética?","corpus":["andina"]}

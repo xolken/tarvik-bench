@@ -1,0 +1,40 @@
+{"id":"cla-01","type":"rule","markdown":"Todo paquete de más de 30 kilos lo levantan dos personas. Sin excepción."}
+{"id":"cla-02","type":"rule","markdown":"Las puertas de los furgones permanecen cerradas con llave mientras el conductor no esté a la vista."}
+{"id":"cla-03","type":"rule","markdown":"Siempre se escribe el número de guía en el asunto de un correo al cliente."}
+{"id":"cla-04","type":"rule","markdown":"Es obligatorio apagar el motor del vehículo durante el cargue."}
+{"id":"cla-05","type":"decision","markdown":"Decidimos pasar la reunión de tráfico de los lunes a los viernes. Consideramos dejarla los lunes, pero los datos del fin de semana llegaban incompletos."}
+{"id":"cla-06","type":"decision","markdown":"El comité eligió impresoras térmicas en lugar de láser para las etiquetas, por su menor costo por unidad."}
+{"id":"cla-07","type":"decision","markdown":"Se aprobó abrir la ruta Medellín–Montería con vehículo propio desde marzo. La alternativa era seguir con un aliado."}
+{"id":"cla-08","type":"decision","markdown":"Acordamos no renovar el contrato de la bodega satélite de Rionegro al terminar el año."}
+{"id":"cla-09","type":"policy","markdown":"Política de uso de vehículos. Alcance: todo el personal. Los vehículos de la empresa se usan solo para trabajo. El incumplimiento da lugar a un proceso disciplinario. Responsable: gestión humana."}
+{"id":"cla-10","type":"policy","markdown":"Política de compras sostenibles. La empresa prefiere proveedores con empaques reciclables. Aplica a todas las sedes. Se revisa cada año."}
+{"id":"cla-11","type":"policy","markdown":"Política de tratamiento de datos de clientes. Los datos se usan solo para prestar el servicio y no se venden a terceros. Aplica a empleados y aliados."}
+{"id":"cla-12","type":"policy","markdown":"Política de horas extra. Las horas extra las aprueba el jefe antes de trabajarlas. Aplica a todos los cargos operativos. Responsable: nómina."}
+{"id":"cla-13","type":"process","markdown":"Recibo de mercancía: 1. Verificar la cita. 2. Contar las cajas. 3. Registrar las novedades. 4. Firmar la remisión. 5. Ubicar en estantería."}
+{"id":"cla-14","type":"process","markdown":"Para dar de baja una estiba: el auxiliar la marca, el jefe la revisa, se registra en el sistema y sale el jueves con la cooperativa."}
+{"id":"cla-15","type":"process","markdown":"Cierre de mes de facturación: conciliar entregas, emitir facturas, enviar al cliente y registrar en contabilidad antes del tercer día hábil."}
+{"id":"cla-16","type":"process","markdown":"Solicitud de uniforme: la persona llena el formulario, el jefe aprueba y almacén entrega en cinco días."}
+{"id":"cla-17","type":"no_go","markdown":"No vendemos ni alquilamos los datos de contacto de los destinatarios. Este negocio está descartado para siempre, aunque un cliente lo pida."}
+{"id":"cla-18","type":"no_go","markdown":"Nunca prestamos vehículos propios a terceros, ni siquiera a aliados. Es una línea que no se cruza."}
+{"id":"cla-19","type":"postmortem","markdown":"Análisis de la caída del 4 de mayo. Línea de tiempo: 9:10 falla el servidor; 9:40 se activa el respaldo. Causa raíz: disco lleno. Acciones: alerta al 80 % y limpieza semanal."}
+{"id":"cla-20","type":"postmortem","markdown":"Revisión posterior al retraso de Semana Santa. Qué pasó, por qué pasó y qué cambiamos: faltó reservar aliados con un mes. Acción: calendario anual de picos."}
+{"id":"cla-21","type":"incident","markdown":"El 12 de junio a las 15:20 un furgón chocó contra la puerta 3 de Funza. No hubo heridos. La puerta quedó fuera de servicio dos días."}
+{"id":"cla-22","type":"incident","markdown":"El 3 de septiembre se fue la luz en Itagüí durante 50 minutos. La planta arrancó tarde y se detuvo el alistamiento."}
+{"id":"cla-23","type":"mistake","markdown":"Me equivoqué al cargar las tarifas nuevas sin borrar las viejas: el sistema tomó las dos y cotizó mal. Hay que borrar la tabla anterior antes de cargar."}
+{"id":"cla-24","type":"mistake","markdown":"Error: se programaron dos camiones en el mismo muelle porque la agenda se copió de la semana anterior. No se vuelve a copiar la agenda."}
+{"id":"cla-25","type":"anti_pattern","markdown":"Mala práctica que se repite: guardar las llaves de los montacargas puestas «para ganar tiempo». Parece eficiente, pero cualquiera los mueve. Lo correcto es el tablero de llaves."}
+{"id":"cla-26","type":"anti_pattern","markdown":"Evitar este patrón: resolver cada queja con un descuento. Tapa el problema, acostumbra al cliente y nadie arregla la causa."}
+{"id":"cla-27","type":"lesson","markdown":"Aprendimos que avisar una demora antes de que el cliente pregunte reduce las quejas a la mitad."}
+{"id":"cla-28","type":"lesson","markdown":"Lección del piloto de Pereira: el conductor que conoce el barrio entrega 20 % más rápido que uno con mejor vehículo."}
+{"id":"cla-29","type":"lesson","markdown":"Después de tres temporadas aprendimos que capacitar temporales por parejas funciona mejor que en grupo."}
+{"id":"cla-30","type":"pattern","markdown":"Patrón que funciona para rutas urbanas: empezar por el punto más lejano y volver hacia la bodega. Se usa cuando hay más de 15 paradas."}
+{"id":"cla-31","type":"pattern","markdown":"Solución reutilizable: poner los productos de mayor rotación a la altura de la cintura y cerca del muelle. Sirve en cualquier bodega con alistamiento manual."}
+{"id":"cla-32","type":"playbook","markdown":"Guía ante un paro de transportadores. Si se anuncia: adelantar despachos. Si ya empezó: priorizar medicamentos y avisar a los clientes. Si dura más de tres días: usar carga aérea."}
+{"id":"cla-33","type":"playbook","markdown":"Qué hacer si un cliente amenaza con irse: escuchar sin interrumpir, revisar sus últimas 20 entregas, proponer un plan de 30 días y agendar el seguimiento."}
+{"id":"cla-34","type":"glossary","markdown":"Última milla: el tramo final de una entrega, desde la bodega de la ciudad hasta la puerta del destinatario."}
+{"id":"cla-35","type":"glossary","markdown":"Remisión: documento que acompaña la mercancía y dice qué se envía, quién lo envía y quién lo recibe."}
+{"id":"cla-36","type":"note","markdown":"La cafetería de Funza cambió de proveedor en agosto. El almuerzo ahora se sirve desde las 11:45."}
+{"id":"cla-37","type":"note","markdown":"El barrio nuevo al norte de Yumbo todavía no aparece en los mapas del navegador."}
+{"id":"cla-38","type":"example","markdown":"Ejemplo de un buen registro de novedad: «Caja 3 de 5, esquina inferior izquierda hundida, producto intacto, 14:32, recibe portería»."}
+{"id":"cla-39","type":"project_card","markdown":"Proyecto: Ruta Caribe. Objetivo: entregar en Montería y Sincelejo en 48 horas. Estado: en piloto. Responsable: tráfico. Inicio: marzo. Próximo hito: evaluación en junio."}
+{"id":"cla-40","type":"discard","markdown":"Descartamos usar lockers en estaciones de metro. Lo evaluamos tres meses: el arriendo costaba más que el segundo intento de entrega. No retomar salvo que baje el arriendo."}

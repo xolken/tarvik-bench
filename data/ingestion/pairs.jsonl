@@ -1,0 +1,50 @@
+{"id":"dup-01","kind":"duplicate","a":"Los pagos a proveedores se hacen los viernes.","b":"A los proveedores se les paga todos los viernes."}
+{"id":"dup-02","kind":"duplicate","a":"Cada conductor lleva dos juegos de guías impresas.","b":"Las guías se llevan impresas por duplicado en cada vehículo; las porta el conductor."}
+{"id":"dup-03","kind":"duplicate","a":"El uniforme se entrega dos veces al año, en enero y en julio.","b":"La dotación de uniformes es semestral: enero y julio."}
+{"id":"dup-04","kind":"duplicate","a":"No se fuma dentro de las bodegas ni en los muelles.","b":"Está prohibido fumar en bodegas y muelles."}
+{"id":"dup-05","kind":"duplicate","a":"Los temporales reciben inducción de cuatro horas antes de su primer turno.","b":"Antes del primer turno, todo auxiliar temporal pasa por una inducción de 4 horas."}
+{"id":"dup-06","kind":"duplicate","a":"Las facturas se envían por correo en formato PDF.","b":"El cliente recibe su factura en PDF por correo electrónico."}
+{"id":"dup-07","kind":"duplicate","a":"El parqueadero de Itagüí cierra a las 22:00.","b":"A las diez de la noche se cierra el parqueadero de la bodega de Itagüí."}
+{"id":"dup-08","kind":"duplicate","a":"Los paquetes sin dirección completa se apartan en la zona azul.","b":"Si a un paquete le falta parte de la dirección, va a la zona azul."}
+{"id":"dup-09","kind":"duplicate","a":"La planta eléctrica se prueba el primer sábado de cada mes.","b":"Prueba mensual de la planta eléctrica: primer sábado."}
+{"id":"dup-10","kind":"duplicate","a":"Un cambio de tarifa se avisa al cliente con 30 días de anticipación.","b":"Los clientes conocen un cambio de tarifa un mes antes (30 días)."}
+{"id":"dup-11","kind":"duplicate","a":"Los extranjeros se registran en portería con pasaporte.","b":"En portería, el documento válido para un extranjero es el pasaporte."}
+{"id":"dup-12","kind":"duplicate","a":"El respaldo de la base de datos se hace cada noche a las 2:00.","b":"Todas las noches, a las 2 a. m., corre el respaldo de la base."}
+{"id":"dup-13","kind":"duplicate","a":"El flete de regreso vacío no se cobra al cliente.","b":"No se factura al cliente el viaje de regreso sin carga."}
+{"id":"dup-14","kind":"duplicate","a":"Las estanterías se cargan de abajo hacia arriba.","b":"Primero se llenan los niveles bajos de la estantería y después los altos."}
+{"id":"dup-15","kind":"duplicate","a":"Un paquete no reclamado se guarda 20 días.","b":"La custodia de paquetes sin reclamar es de veinte días."}
+{"id":"con-01","kind":"contradiction","a":"Los pagos a proveedores se hacen los viernes.","b":"Los pagos a proveedores se hacen los martes."}
+{"id":"con-02","kind":"contradiction","a":"Las entregas del domingo tienen un recargo de 20 %.","b":"Las entregas del domingo no tienen ningún recargo."}
+{"id":"con-03","kind":"contradiction","a":"El conductor puede llevar un acompañante.","b":"Ningún conductor puede llevar acompañantes."}
+{"id":"con-04","kind":"contradiction","a":"El casco es obligatorio en la zona de oficinas de la bodega.","b":"En la zona de oficinas de la bodega no se exige casco."}
+{"id":"con-05","kind":"contradiction","a":"Un reclamo por daño se radica dentro de los 3 días siguientes a la entrega.","b":"El plazo para radicar un reclamo por daño es de 10 días desde la entrega."}
+{"id":"con-06","kind":"contradiction","a":"La planta eléctrica se prueba cada mes.","b":"La planta eléctrica se prueba una vez al año."}
+{"id":"con-07","kind":"contradiction","a":"Las notas crédito las aprueba el jefe de facturación.","b":"Solo la gerencia financiera aprueba las notas crédito."}
+{"id":"con-08","kind":"contradiction","a":"El almacenamiento de los primeros 15 días es gratis.","b":"El almacenamiento se cobra desde el primer día."}
+{"id":"con-09","kind":"contradiction","a":"La bodega de Yumbo trabaja 24 horas.","b":"La bodega de Yumbo cierra a las 22:00."}
+{"id":"con-10","kind":"contradiction","a":"Los sobres no necesitan firma de quien recibe.","b":"Todo envío, incluidos los sobres, exige la firma de quien recibe."}
+{"id":"con-11","kind":"contradiction","a":"El período de prueba de un auxiliar es de un mes.","b":"El período de prueba de los auxiliares dura dos meses."}
+{"id":"con-12","kind":"contradiction","a":"Los paquetes grandes van en el fondo del furgón.","b":"Los paquetes grandes van junto a la puerta del furgón."}
+{"id":"con-13","kind":"contradiction","a":"Se aceptan pagos en efectivo hasta 2 millones de pesos.","b":"La empresa no acepta pagos en efectivo."}
+{"id":"con-14","kind":"contradiction","a":"El cliente elige la franja horaria de su entrega.","b":"No se ofrecen franjas horarias: la ruta define la hora de entrega."}
+{"id":"con-15","kind":"contradiction","a":"Los vehículos propios se renuevan cada 5 años.","b":"Los vehículos propios se renuevan cada 8 años."}
+{"id":"sim-01","kind":"similar","a":"Los pagos a proveedores se hacen los viernes.","b":"La nómina se paga el último día hábil del mes."}
+{"id":"sim-02","kind":"similar","a":"El uniforme se entrega en enero y en julio.","b":"El uniforme se devuelve al terminar el contrato."}
+{"id":"sim-03","kind":"similar","a":"No se fuma dentro de las bodegas.","b":"No se come dentro de las bodegas."}
+{"id":"sim-04","kind":"similar","a":"La planta eléctrica se prueba cada mes.","b":"La planta eléctrica tiene combustible para 12 horas."}
+{"id":"sim-05","kind":"similar","a":"Los paquetes sin dirección completa van a la zona azul.","b":"Los paquetes dañados van a la zona roja."}
+{"id":"sim-06","kind":"similar","a":"Las facturas se envían en PDF.","b":"Las facturas llevan el número de contrato."}
+{"id":"sim-07","kind":"similar","a":"Un paquete no reclamado se guarda 20 días en Funza.","b":"Un paquete no reclamado se guarda 10 días en Yumbo."}
+{"id":"sim-08","kind":"similar","a":"El respaldo de la base se hace a las 2:00.","b":"El respaldo de la base se conserva 30 días."}
+{"id":"sim-09","kind":"similar","a":"Los temporales reciben inducción de cuatro horas.","b":"Los conductores reciben inducción de dos días."}
+{"id":"sim-10","kind":"similar","a":"Las entregas del domingo tienen un recargo de 20 %.","b":"Las entregas nocturnas tienen un recargo de 25 %."}
+{"id":"sim-11","kind":"similar","a":"El conductor revisa las llantas antes de salir.","b":"El conductor revisa las luces antes de salir."}
+{"id":"sim-12","kind":"similar","a":"Un cambio de tarifa se avisa con 30 días.","b":"Un cambio de ruta se avisa con 3 días."}
+{"id":"sim-13","kind":"similar","a":"Los sobres no necesitan firma.","b":"Los paquetes de más de un millón de pesos necesitan firma y cédula."}
+{"id":"sim-14","kind":"similar","a":"La bodega de Yumbo trabaja 24 horas.","b":"La bodega de Itagüí cierra a las 22:00."}
+{"id":"sim-15","kind":"similar","a":"Los extranjeros se registran con pasaporte.","b":"Los visitantes reciben una escarapela verde."}
+{"id":"sim-16","kind":"similar","a":"Las estanterías se cargan de abajo hacia arriba.","b":"Las estanterías se inspeccionan cada semestre."}
+{"id":"sim-17","kind":"similar","a":"Se aceptan pagos en efectivo en Funza hasta 2 millones de pesos.","b":"En Yumbo no se aceptan pagos en efectivo."}
+{"id":"sim-18","kind":"similar","a":"Los vehículos propios se renuevan cada 5 años.","b":"Los vehículos propios se lavan cada semana."}
+{"id":"sim-19","kind":"similar","a":"El almacenamiento de los primeros 15 días es gratis.","b":"El seguro de almacenamiento cuesta 0,2 % mensual."}
+{"id":"sim-20","kind":"similar","a":"Las notas crédito las aprueba el jefe de facturación.","b":"Las notas débito las aprueba el jefe de cartera."}

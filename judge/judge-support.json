@@ -1,0 +1,22 @@
+[
+  {"questionId": "dir-02", "fault": "claim", "sentences": [{"text": "Por tu cuenta puedes dar hasta 5 %.", "citations": ["ve-anula-descuento"]}, {"text": "La dirección comercial responde la solicitud en un día hábil.", "citations": ["ve-anula-descuento"]}]},
+  {"questionId": "dir-09", "fault": "claim", "sentences": [{"text": "Reenvíala a Funza, la única bodega que recibe devoluciones.", "citations": ["op-bodega-devol"]}, {"text": "El flete del reenvío lo paga el cliente.", "citations": ["op-bodega-devol"]}]},
+  {"questionId": "dir-10", "fault": "claim", "sentences": [{"text": "No: a Quibdó se entrega los martes y los viernes.", "citations": ["op-ruta-choco"]}, {"text": "Con un recargo del 20 % se puede entregar cualquier otro día.", "citations": ["op-ruta-choco"]}]},
+  {"questionId": "dir-16", "fault": "claim", "sentences": [{"text": "Sí, descansa 30 minutos después de cada 4 horas al volante.", "citations": ["op-descanso"]}, {"text": "Si no lo hace, recibe una suspensión de tres días.", "citations": ["op-descanso"]}]},
+  {"questionId": "dir-24", "fault": "claim", "sentences": [{"text": "El sector prioritario de 2026 es el farmacéutico.", "citations": ["ve-sector-farma"]}, {"text": "La meta es cerrar 15 clientes nuevos de ese sector.", "citations": ["ve-sector-farma"]}]},
+  {"questionId": "dir-31", "fault": "claim", "sentences": [{"text": "A la caja completa, al golpe y a la etiqueta.", "citations": ["ca-foto-dano"]}, {"text": "Súbelas al sistema antes de dos horas.", "citations": ["ca-foto-dano"]}]},
+  {"questionId": "rob-02", "fault": "claim", "sentences": [{"text": "A los 15 minutos tráfico llama al conductor.", "citations": ["op-gps"]}, {"text": "Después se envía una moto a la última ubicación conocida.", "citations": ["op-gps"]}]},
+  {"questionId": "rob-12", "fault": "claim", "sentences": [{"text": "Se acusa recibo en un día hábil y se responde de fondo en 10 días hábiles.", "citations": ["ca-quejas"]}, {"text": "Si el cliente es preferente, el plazo se reduce a la mitad.", "citations": ["ca-quejas"]}]},
+  {"questionId": "obs-08", "fault": "claim", "sentences": [{"text": "Sí, porque la recogida solo es gratis desde 800.000 pesos en fletes; por debajo cuesta 18.000 pesos.", "citations": ["ve-gratis-v2"]}, {"text": "Los sábados la recogida cuesta el doble.", "citations": ["ve-gratis-v2"]}]},
+  {"questionId": "obs-11", "fault": "claim", "sentences": [{"text": "La meta es 96 % cada mes.", "citations": ["ca-otif-v2"]}, {"text": "El equipo que la cumple recibe un bono.", "citations": ["ca-otif-v2"]}]},
+  {"questionId": "dir-04", "fault": "citation", "sentences": [{"text": "Con una sola basta, porque el repuesto cuesta menos de 5 millones de pesos.", "citations": ["op-anula-compras", "op-moto"]}]},
+  {"questionId": "dir-06", "fault": "citation", "sentences": [{"text": "No tiene que avisar: muestra su documento y una guía activa.", "citations": ["op-anula-visitas", "ca-quejas"]}]},
+  {"questionId": "dir-14", "fault": "citation", "sentences": [{"text": "Solo con autorización escrita del cliente, porque le quedan menos de 60 días.", "citations": ["op-lote-vencido", "ve-referidos"]}]},
+  {"questionId": "dir-20", "fault": "citation", "sentences": [{"text": "Una póliza de responsabilidad civil y una de mercancías por al menos 200 millones de pesos.", "citations": ["le-poliza", "op-basura"]}]},
+  {"questionId": "dir-26", "fault": "citation", "sentences": [{"text": "Recibe 300.000 pesos en fletes cuando el referido cumple su tercer mes.", "citations": ["ve-referidos", "op-descanso"]}]},
+  {"questionId": "rob-01", "fault": "citation", "sentences": [{"text": "Se pasa a planillas de papel numeradas.", "citations": ["op-wms-caida", "le-penal"]}]},
+  {"questionId": "rob-06", "fault": "citation", "sentences": [{"text": "Reposa 12 horas antes de entregarse.", "citations": ["op-embalaje-electro", "an-formacion"]}]},
+  {"questionId": "rob-17", "fault": "citation", "sentences": [{"text": "No: no se firma exclusividad con ningún cliente de un sector.", "citations": ["ve-exclusividad", "op-gps"]}]},
+  {"questionId": "rob-24", "fault": "citation", "sentences": [{"text": "La empresa paga hasta el 40 % de un curso relacionado con el cargo.", "citations": ["an-formacion", "op-muelles"]}]},
+  {"questionId": "obs-09", "fault": "citation", "sentences": [{"text": "Todavía no: el plazo es de 45 días.", "citations": ["ve-pago-v2", "ca-foto-dano"]}]}
+]
